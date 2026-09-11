@@ -15,14 +15,14 @@ coherent, open-source system.
 
 | Repo | What it is |
 |---|---|
-| [`wallet-contracts`](#) | Soroban smart contracts — wallet, factory, and policy logic |
-| [`wallet-sdk`](#) | TypeScript SDK for passkey signing and contract interaction |
-| [`relay-backend`](#) | Fee sponsorship, session keys, guardian recovery, indexing |
-| [`web-dashboard`](#) | Web app for wallet management |
-| [`mobile-app`](#) | React Native / Expo mobile app |
-| [`demo-app`](#) | End-to-end product demo built on the SDK |
-| [`infra`](#) | CI/CD, environments, deployment configs |
-| [`docs`](#) | Public developer documentation site |
+| [`wallet-contracts`](wallet-contracts) | Soroban smart contracts — wallet, factory, and policy logic |
+| [`wallet-sdk`](wallet-sdk) | TypeScript SDK for passkey signing and contract interaction |
+| [`relay-backend`](relay-backend) | Fee sponsorship, session keys, guardian recovery, indexing |
+| [`web-dashboard`](web-dashboard) | Web app for wallet management |
+| [`mobile-app`](mobile-app) | React Native / Expo mobile app |
+| [`demo-app`](demo-app) | End-to-end product demo built on the SDK |
+| [`infra`](infra) | CI/CD, environments, deployment configs |
+| [`docs`](docs) | Public developer documentation site |
 
 
 ---
