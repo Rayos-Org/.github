@@ -1,58 +1,113 @@
-# Rayos Organisation
+<div align="center">
 
-**Seedless, passkey-native smart wallets for Stellar.**
+# ⚡ Rayos
 
-Rayos builds open-source smart account infrastructure on Stellar/Soroban — wallets secured
-by device passkeys (Face ID / Touch ID / Windows Hello) instead of seed phrases, with
-on-chain spend limits, session keys, and guardian-based recovery.
+### Seedless. Passkey-Native. Smart Wallets for Stellar.
 
-This organization is dedicated entirely to this project — every repo below is part of one
-coherent, open-source system.
+*No seed phrases. No passwords. Just your face, fingerprint, or device PIN.*
+
+[![Apache-2.0 License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Built on Stellar](https://img.shields.io/badge/Built%20on-Stellar%20%2F%20Soroban-7c3aed)](https://stellar.org)
+[![Open Source](https://img.shields.io/badge/Open%20Source-100%25-22c55e)](https://github.com/Rayos-Org)
+
+</div>
 
 ---
 
-### 📦 Repositories
+## 🌟 What is Rayos?
 
-| Repo | What it is |
+Rayos is an **open-source smart wallet system** built on the [Stellar](https://stellar.org) blockchain — designed so that anyone, technical or not, can own and control their digital assets **without ever writing down a secret phrase**.
+
+Traditional crypto wallets make you write down a "seed phrase" — a string of 12–24 random words that, if lost or stolen, means losing everything forever. **Rayos eliminates this entirely.**
+
+Instead, your wallet is secured by the same technology that unlocks your phone:
+- 🍎 **Face ID** (iPhone / Mac)
+- 👆 **Touch ID** (fingerprint)
+- 🪟 **Windows Hello** (face or PIN)
+
+These are called **passkeys** — a modern, phishing-resistant standard already trusted by Apple, Google, and Microsoft. Rayos brings that same level of security to blockchain.
+
+---
+
+## 🔐 How It Works — Simply Put
+
+```
+You tap "Send"
+  → Your device asks for Face ID / fingerprint
+  → Your phone signs the transaction locally (your key never leaves your device)
+  → The transaction is submitted on-chain via Stellar
+  → Done. No passwords. No seed phrases. No browser extensions.
+```
+
+Beyond basic sending and receiving, Rayos supports:
+
+| Feature | What it means for you |
 |---|---|
-| [`wallet-contracts`](https://github.com/Rayos-Org/wallet-contracts) | Soroban smart contracts — wallet, factory, and policy logic |
-| [`wallet-sdk`](https://github.com/Rayos-Org/wallet-sdk) | TypeScript SDK for passkey signing and contract interaction |
-| [`relay-backend`](https://github.com/Rayos-Org/relay-backend) | Fee sponsorship, session keys, guardian recovery, indexing |
-| [`web-dashboard`](https://github.com/Rayos-Org/web-dashboard) | Web app for wallet management |
-| [`mobile-app`](https://github.com/Rayos-Org/mobile-app) | React Native / Expo mobile app |
-| [`demo-app`](https://github.com/Rayos-Org/demo-app) | End-to-end product demo built on the SDK |
-| [`infra`](https://github.com/Rayos-Org/infra) | CI/CD, environments, deployment configs |
-| [`docs`](https://github.com/Rayos-Org/docs) | Public developer documentation site |
-
+| 🔒 **Spend Limits** | Set a daily maximum — no single transaction can drain your wallet |
+| 🗝️ **Session Keys** | Let apps act on your behalf temporarily, within strict limits you define |
+| 🛡️ **Guardian Recovery** | Designate trusted people or devices to help you recover access if you lose your phone |
+| ⛽ **Fee Sponsorship** | Transaction fees are handled behind the scenes — no need to hold XLM just to pay gas |
 
 ---
 
-### 🛠️ Built With
+## 📦 Repositories
 
-Rust · Soroban · TypeScript · Next.js · React Native · Expo · Tailwind CSS · shadcn/ui · Neon · Vercel
+Every repository in this organization is one piece of the same system, built to work together.
 
-Every dependency in this project is open source, end to end — contracts to backend to UI.
+| Repository | What it does | Who it's for |
+|---|---|---|
+| [`wallet-contracts`](https://github.com/Rayos-Org/wallet-contracts) | The on-chain smart contracts — the core logic of your wallet living on Stellar | Rust / blockchain devs |
+| [`wallet-sdk`](https://github.com/Rayos-Org/wallet-sdk) | TypeScript library to integrate Rayos wallets into any web or mobile app | App developers |
+| [`relay-backend`](https://github.com/Rayos-Org/relay-backend) | The backend service handling fee sponsorship, session keys, and guardian recovery | Backend / infra devs |
+| [`web-dashboard`](https://github.com/Rayos-Org/web-dashboard) | The browser-based wallet dashboard for managing your account | End users |
+| [`mobile-app`](https://github.com/Rayos-Org/mobile-app) | The iOS & Android mobile app for on-the-go wallet access | End users |
+| [`demo-app`](https://github.com/Rayos-Org/demo-app) | A full working demo showing Rayos in action, end to end | Everyone |
+| [`infra`](https://github.com/Rayos-Org/infra) | CI/CD pipelines, deployment configs, and environment management | DevOps / infra devs |
+| [`docs`](https://github.com/Rayos-Org/docs) | The public developer documentation site | Everyone |
 
----
-
-### 🤝 Contributing
-
-We welcome contributors of all experience levels.
-
-1. Pick any repo above and read its `ARCHITECTURE.md` first — it explains structure,
-   conventions, and where things live before you start reading code.
-2. Check open issues labeled `good-first-issue` for a low-friction way in.
-3. See each repo's `CONTRIBUTING.md` for setup and PR conventions.
-
-Found a security issue? Please see `SECURITY.md` — do not open a public issue for
-vulnerabilities.
+> **Not sure where to start?** Try [`demo-app`](https://github.com/Rayos-Org/demo-app) to see it live, or [`docs`](https://github.com/Rayos-Org/docs) to understand how it all fits together.
 
 ---
 
-### 📄 License
+## 🛠️ Technology Stack
 
-All Rayos repositories are released under the **Apache-2.0 License**.
+Rayos is built entirely with open-source tools, from the blockchain layer up to the UI.
+
+| Layer | Technologies |
+|---|---|
+| **Smart Contracts** | Rust · Soroban (Stellar's smart contract platform) |
+| **SDK & Frontend** | TypeScript · Next.js · Tailwind CSS · shadcn/ui |
+| **Mobile** | React Native · Expo |
+| **Backend** | Node.js · Neon (serverless Postgres) |
+| **Deployment** | Vercel · GitHub Actions |
+
+Every single dependency is open source — no black boxes, no proprietary lock-in.
 
 ---
 
-<sub>Building open, non-custodial wallet infrastructure for the Stellar ecosystem.</sub>
+## 🤝 Contributing
+
+We welcome contributors of **all experience levels** — whether you're a seasoned Rust developer, a frontend engineer, or just getting started.
+
+1. **Explore** — Browse the repos above and find one that matches your skills or interests.
+2. **Read first** — Each repo has an `ARCHITECTURE.md` explaining its structure before you dive in.
+3. **Find an issue** — Look for issues tagged `good first issue` for a friendly starting point.
+4. **Follow the conventions** — See `CONTRIBUTING.md` for branch naming, commit style, and PR guidelines.
+
+**Found a security vulnerability?** Please do **not** open a public issue. Follow the responsible disclosure process described in [`SECURITY.md`](https://github.com/Rayos-Org/.github/blob/main/SECURITY.md).
+
+---
+
+## 📄 License
+
+All Rayos repositories are released under the **[Apache-2.0 License](https://opensource.org/licenses/Apache-2.0)** — free to use, modify, and build upon.
+
+---
+
+<div align="center">
+
+*Building open, non-custodial wallet infrastructure for the Stellar ecosystem.*
+
+**[Docs](https://github.com/Rayos-Org/docs) · [Demo](https://github.com/Rayos-Org/demo-app) · [Security](https://github.com/Rayos-Org/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/Rayos-Org/.github/blob/main/CONTRIBUTING.md)**
+
+</div>
