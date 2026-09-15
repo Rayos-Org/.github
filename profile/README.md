@@ -14,6 +14,14 @@
 
 ---
 
+## 🎥 Watch the Demo
+
+See Rayos in action! This demo video walks through the entire experience — from creating a passkey wallet to signing a gasless transaction, all without a single seed phrase.
+
+[![Rayos Demo Video](https://img.youtube.com/vi/TBoJpv0-9N0/maxresdefault.jpg)](https://youtu.be/TBoJpv0-9N0)
+
+---
+
 ## 🌟 What is Rayos?
 
 Rayos is an **open-source smart wallet system** built on the [Stellar](https://stellar.org) blockchain — designed so that anyone, technical or not, can own and control their digital assets **without ever writing down a secret phrase**.
