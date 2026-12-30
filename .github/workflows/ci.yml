@@ -1,0 +1,24 @@
+name: "CI · Org Community Health & Profile Check"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Verify Org Health Files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required org health files
+        run: |
+          for f in profile/README.md SECURITY.md CONTRIBUTING.md CODE_OF_CONDUCT.md; do
+            test -s "$f" || { echo "Missing or empty: $f"; exit 1; }
+          done
+          echo "All Rayos-Org community health files are present."
