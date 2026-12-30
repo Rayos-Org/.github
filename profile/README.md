@@ -67,9 +67,9 @@ Every repository in this organization is one piece of the same system, built to 
 | [`wallet-contracts`](https://github.com/Rayos-Org/wallet-contracts) | The on-chain smart contracts — the core logic of your wallet living on Stellar | Rust / blockchain devs |
 | [`wallet-sdk`](https://github.com/Rayos-Org/wallet-sdk) | TypeScript library to integrate Rayos wallets into any web or mobile app | App developers |
 | [`relay-backend`](https://github.com/Rayos-Org/relay-backend) | The backend service handling fee sponsorship, session keys, and guardian recovery | Backend / infra devs |
-| [`web-dashboard`](https://github.com/Rayos-Org/web-dashboard) | The browser-based wallet dashboard for managing your account | End users |
-| [`mobile-app`](https://github.com/Rayos-Org/mobile-app) | The iOS & Android mobile app for on-the-go wallet access | End users |
-| [`demo-app`](https://github.com/Rayos-Org/demo-app) | A full working demo showing Rayos in action, end to end | Everyone |
+| [`web-dashboard`](https://github.com/Rayos-Org/web-dashboard) | Browser smart wallet dashboard & `/admin` console ([rayos-web.vercel.app](https://rayos-web.vercel.app/)) | End users & operators |
+| [`mobile-app`](https://github.com/Rayos-Org/mobile-app) | Native iOS & Android app *(Experimental / Alpha — Frozen pending SDK v0.3.0 parity)* | Early testers |
+| [`demo-app`](https://github.com/Rayos-Org/demo-app) | Live passkey checkout showcase with 1-click wallet creation ([rayos-demo-app.vercel.app](https://rayos-demo-app.vercel.app/)) | Everyone |
 | [`infra`](https://github.com/Rayos-Org/infra) | CI/CD pipelines, deployment configs, and environment management | DevOps / infra devs |
 | [`docs`](https://github.com/Rayos-Org/docs) | The public developer documentation site | Everyone |
 
@@ -108,7 +108,7 @@ We welcome contributors of **all experience levels** — whether you're a season
 
 ## 📄 License
 
-All Rayos repositories are released under the **[Apache-2.0 License](https://opensource.org/licenses/Apache-2.0)** — free to use, modify, and build upon.
+All Rayos repositories use open-source licenses (`Apache-2.0` for contracts, infra, and docs; `MIT` for SDK, relay, dashboard, demo, and mobile). See each repository's `LICENSE` file for exact terms.
 
 ---
 
@@ -116,6 +116,6 @@ All Rayos repositories are released under the **[Apache-2.0 License](https://ope
 
 *Building open, non-custodial wallet infrastructure for the Stellar ecosystem.*
 
-**[Docs](https://github.com/Rayos-Org/docs) · [Demo](https://github.com/Rayos-Org/demo-app) · [Security](https://github.com/Rayos-Org/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/Rayos-Org/.github/blob/main/CONTRIBUTING.md)**
+**[Live Dashboard](https://rayos-web.vercel.app/) · [Demo](https://github.com/Rayos-Org/demo-app) · [Docs](https://github.com/Rayos-Org/docs) · [Security](https://github.com/Rayos-Org/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/Rayos-Org/.github/blob/main/CONTRIBUTING.md)**
 
 </div>
